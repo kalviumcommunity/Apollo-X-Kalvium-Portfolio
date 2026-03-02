@@ -1,0 +1,11 @@
+blank_issues_enabled: true
+contact_links:
+  - name: 💬 General Discussion
+    url: https://github.com/your-org/apolloxkalvium_portfolio/discussions
+    about: Ask questions and discuss ideas with the community
+  - name: 📚 Documentation
+    url: https://github.com/your-org/apolloxkalvium_portfolio#readme
+    about: Check out the README and CONTRIBUTING guide
+  - name: 🔒 Security Issue
+    url: https://github.com/your-org/apolloxkalvium_portfolio/security/advisories/new
+    about: Report a security vulnerability privately
