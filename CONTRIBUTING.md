@@ -14,13 +14,16 @@ Thank you for your interest in contributing to the Apollo x Kalvium Portfolio! T
 
 ## 🤝 Code of Conduct
 
-By participating in this project, you agree to abide by our Code of Conduct:
+By participating in this project, you agree to abide by our [Code of Conduct](CODE_OF_CONDUCT.md). Please read it to understand the expectations for all contributors.
 
+**Key principles:**
 - Be respectful and inclusive
 - Welcome newcomers and help them get started
 - Provide constructive feedback
 - Focus on what's best for the community
 - Show empathy towards other contributors
+
+For full details, enforcement guidelines, and reporting procedures, please see our [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md) file.
 
 ## 🎯 Types of Contributions
 
@@ -89,7 +92,33 @@ We welcome various types of contributions:
    npm install
    ```
 
-5. **Start development server**
+5. **Set up your database** ⚠️ **REQUIRED**
+   ```bash
+   # Copy the environment template
+   cp .env.example .env.local
+   ```
+   
+   Edit `.env.local` and add your MongoDB connection string:
+   - Get a free MongoDB Atlas account at https://www.mongodb.com/cloud/atlas
+   - Or use a local MongoDB instance
+   - Replace `MONGODB_URI` with your connection string
+   - Update `ADMIN_USERNAME` and `ADMIN_PASSWORD` if needed
+
+6. **Seed the database with test data**
+   ```bash
+   npm run seed
+   ```
+   
+   This will populate your database with sample data for:
+   - Team members
+   - Projects
+   - Events
+   - Achievements
+   - Gallery items
+   
+   **Note**: Without seeded data, pages will be empty and you won't be able to test properly!
+
+7. **Start development server**
    ```bash
    npm run dev
    ```

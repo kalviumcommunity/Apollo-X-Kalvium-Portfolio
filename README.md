@@ -239,6 +239,10 @@ We welcome contributions from the community! This portfolio is designed to be a 
 
 For detailed contribution guidelines, please read our [CONTRIBUTING.md](CONTRIBUTING.md) file.
 
+### Code of Conduct
+
+By participating in this project, you agree to abide by our [Code of Conduct](CODE_OF_CONDUCT.md). We are committed to providing a welcoming and inclusive environment for all contributors.
+
 ## 📝 Content Guidelines
 
 When adding content to the portfolio:
